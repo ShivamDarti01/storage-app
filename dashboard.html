@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Storage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>☁️ Drive</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="main">
+    <div id="dropArea" class="drop-area">
+        <p>Drag & Drop Files</p>
+        <input type="file" id="fileInput" multiple hidden>
+        <button onclick="fileInput.click()">Upload</button>
+    </div>
+
+    <div id="fileList" class="grid"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
